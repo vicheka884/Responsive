@@ -1,0 +1,486 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    
+}
+
+/* Background section */
+.hero-section {
+    position: relative;
+    height: 70vh;
+    background: url(/image.png) no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    color: white;
+    text-align: left;
+}
+
+/* Overlay for dark effect */
+.hero-section::before {
+    /* content: ""; */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Text content */
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+}
+
+.hero-content p {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero-content .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: orange;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.container {
+    font-size: 15px;
+    margin-left: 10px;
+    transition: box-shadow 0.3s ease;
+    position: relative;
+    z-index: 10;
+}
+.container a{
+    color: black;
+    margin-right: 20px;
+    font-size: 18px;
+    text-decoration: none;
+}
+.container a:hover{
+    color: turquoise;
+}
+
+.container,
+.logo {
+    position: fixed;
+    width: 100%;
+    color: black;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 20px;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.logo {
+    position: fixed;
+    width: 80%;
+    justify-content: start;
+
+}
+
+section {
+    height: 100vh;
+    padding: 80px 20px;
+
+}
+
+.card-first-all {
+
+    flex-wrap: wrap;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#Home {
+    background: #f4f4f4;
+}
+
+#PNValue {
+    height: 70vh;
+    /* background: #ddd; */
+}
+
+#Canteen {
+    width: 98%;
+    color: black;
+    /* background: #bbb; */
+}
+
+#Sport {
+    height: 90vh;
+    color: black;
+    /* background: #999; */
+}
+
+#Aerobic {
+    /* background: #777; */
+    color: black
+}
+
+
+
+/* Card Container */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Individual Card */
+.card {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(94, 30, 30, 0.619);
+    width: 40%;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.card-pn {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Headings & Text */
+.card h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.card p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: #555;
+}
+
+
+/* Hover Effect */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 16px rgba(180, 18, 18, 0.454);
+}
+
+h1 {
+
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+
+/* ---------------------canteen food-------------------- */
+.container-food {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+.card-food {
+    width: 220px;
+    text-align: center;
+}
+
+.card-food {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-food:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.card-food {
+    box-shadow: 0 4px 8px white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-food:hover {
+    box-shadow: 0 10px 20px palevioletred;
+    transform: translateY(-8px);
+}
+
+.card-food img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card-food p {
+    color: black;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    color: black;
+    border-collapse: collapse;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #ff9800;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #fff3e0;
+}
+
+.crad {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+
+/* ---------------------------sport-------------------------------------------- */
+
+.sports-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+
+}
+
+.sport-card {
+    background-color: #fff;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* border: 1px solid black; */
+    border-radius: 12px;
+    height: 100%;
+    overflow: hidden;
+}
+
+.sport-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sport-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(250, 197, 197, 0.372);
+}
+
+.sport-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+
+}
+
+.sport-card h2 {
+    margin: 0 0 10px;
+    font-size: 1.5em;
+
+}
+
+.sport-card p {
+    flex-grow: 1;
+    text-align: justify;
+}
+
+/* ----------------------------------aerobic--------------------------- */
+
+.aerobic-container {
+    display: flex;
+    /* grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); */
+    gap: 20px;
+    padding: 40px;
+}
+
+.card-aerobic {
+    background-color: white;
+    color: black;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.card-aerobic:hover {
+    transform: scale(1.02);
+}
+
+.card-aerobic img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-aerobic p {
+    padding: 16px;
+    margin: 0;
+    text-align: center;
+    flex-grow: 1;
+}
+
+/* -------------------------contact us---------------------- */
+#ContactUs {
+    display: flex;
+    flex-direction: column;
+    /* background: #555; */
+    color: rgb(18, 12, 12);
+}
+
+#loginForm {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 60px;
+    border-radius: 30px;
+    gap: 20px;
+    width: 30%;
+    height: 50vh;
+}
+
+form input {
+    display: flex;
+    justify-content: end;
+    height: 30px;
+    border-radius: 10px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.in {
+    display: flex;
+    gap: 90px;
+}
+
+.formart {
+    display: flex;
+    gap: 50%;
+}
+
+.location {
+    display: flex;
+    justify-content: center;
+
+}
+
+.contact-container {
+    display: flex;
+    background-color: whitesmoke;
+    border-radius: 20px;
+    flex-direction: column;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-item {
+    display: flex;
+    margin-top: 10px;
+    margin-left: 20px;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.icon {
+    font-size: 18px;
+}
+
+.label {
+    font-weight: bold;
+}
+
+/* ----------------------footer---------------------- */
+.footer-section {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    width: 110%;
+    margin-top: 30px;
+    margin-left: 16px;
+    color: white;
+    flex-wrap: wrap;
+    font-size: 20px;
+    
+    gap: 30px;
+}
+
+.footer-column {
+    flex: 1 1 200px;
+    min-width: 200px;
+    margin-left: 20px;
+    
+}
+
+.footer-column h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.social-icons img {
+    width: 24px;
+    height: 24px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
